@@ -1249,6 +1249,14 @@ async function packBytes(p) {
   const pr = (async () => {
     const el = document.getElementById('wPk' + p);
     if (el && el.textContent.trim()) return gunz(u8of(el.textContent.trim()));
+    if (!W.shards) { const r = await fetch('world-data/shards.json'); W.shards = r.ok ? await r.json() : {}; }
+    const loc = W.shards[p];
+    if (loc) {
+      const key = 's' + loc[0];
+      if (!W.shardTxt) W.shardTxt = {};
+      if (!W.shardTxt[key]) { const r = await fetch('world-data/' + key + '.b64'); if (!r.ok) throw new Error('pack'); W.shardTxt[key] = (await r.text()).trim().split('\n'); }
+      return gunz(u8of(W.shardTxt[key][loc[1]]));
+    }
     const r = await fetch('world-data/pk' + p + '.b64'); if (!r.ok) throw new Error('pack');
     return gunz(u8of((await r.text()).trim()));
   })(); W.packs.set(p, pr); W.lru.push(p);
