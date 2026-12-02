@@ -1,0 +1,10 @@
+The full combined public Python sources are split here because the single 4.8 MB file was over the GitHub file-API upload limit used to publish this repo:
+
+  all_python.part1.txt
+  all_python.part2.txt
+
+Join them with:
+
+  cat all_python.part1.txt all_python.part2.txt > all_python.txt
+
+Speculative modeling only.
