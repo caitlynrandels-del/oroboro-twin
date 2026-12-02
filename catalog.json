@@ -1,0 +1,457 @@
+{
+ "user": "caitlynrandels-del",
+ "groups": [
+  {
+   "title": "Origin",
+   "blurb": "Where it starts \u2014 the profile, the consolidated system, the early notes.",
+   "items": [
+    {
+     "n": "caitlynrandels-del",
+     "d": "The profile repo \u2014 a door into the public work.",
+     "u": "https://github.com/caitlynrandels-del/caitlynrandels-del",
+     "pages": false,
+     "pu": "2026-11-25T05:23:15Z",
+     "l": "",
+     "live": null
+    },
+    {
+     "n": "Oroboro-Unified-System",
+     "d": "The one consolidated entry: every public repo indexed, plus the conversation synthesis and lexicon.",
+     "u": "https://github.com/caitlynrandels-del/Oroboro-Unified-System",
+     "pages": false,
+     "pu": "2026-12-02T19:32:41Z",
+     "l": "HTML",
+     "live": null
+    },
+    {
+     "n": "Meta-Thesis",
+     "d": "Early thesis notes kept in the public archive.",
+     "u": "https://github.com/caitlynrandels-del/Meta-Thesis",
+     "pages": false,
+     "pu": "2026-08-06T20:58:56Z",
+     "l": "",
+     "live": null
+    }
+   ]
+  },
+  {
+   "title": "Core framework",
+   "blurb": "The loop itself: Isolate \u2192 Reduce \u2192 Process \u2192 \u0394 Reconcile \u2192 Recombine \u2192 Observable equivalence.",
+   "items": [
+    {
+     "n": "Oroboro",
+     "d": "The runtime and systems index \u2014 language treated as a coordinate system, worlds declared from a doctype.",
+     "u": "https://github.com/caitlynrandels-del/Oroboro",
+     "pages": false,
+     "pu": "2026-11-30T23:19:09Z",
+     "l": "Python",
+     "live": null
+    },
+    {
+     "n": "ORB",
+     "d": "MemoryOS: a layer that keeps ongoing context instead of starting from scratch each time.",
+     "u": "https://github.com/caitlynrandels-del/ORB",
+     "pages": false,
+     "pu": "2026-07-31T22:44:13Z",
+     "l": "HTML",
+     "live": null
+    },
+    {
+     "n": "oroboro-os",
+     "d": "A deterministic \u201coperating system\u201d sketched from Genesis, Nexus, Transcriber, Dictator and Levy.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-os",
+     "pages": false,
+     "pu": "2026-11-23T21:28:32Z",
+     "l": "TypeScript",
+     "live": null
+    },
+    {
+     "n": "oroboro-redstone-unified",
+     "d": "The same hub systems rebuilt as a Minecraft redstone circuit, as a way of seeing the loop in gates.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-redstone-unified",
+     "pages": false,
+     "pu": "2026-11-29T17:29:55Z",
+     "l": "Python",
+     "live": null
+    },
+    {
+     "n": "State-Engine-Interface",
+     "d": "A template for a stateful particle engine you can point at your own data.",
+     "u": "https://github.com/caitlynrandels-del/State-Engine-Interface",
+     "pages": false,
+     "pu": "2026-08-04T23:43:24Z",
+     "l": "Python",
+     "live": null
+    },
+    {
+     "n": "SimulationEngine---Template---Stateful-Particle-Engine",
+     "d": "A small, reusable engine for a \u201ccharge up, then burst\u201d particle cycle.",
+     "u": "https://github.com/caitlynrandels-del/SimulationEngine---Template---Stateful-Particle-Engine",
+     "pages": false,
+     "pu": "2026-08-04T22:32:14Z",
+     "l": "JavaScript",
+     "live": null
+    },
+    {
+     "n": "Paradox-Engine-via-Oroboro",
+     "d": "A zero-dependency canvas: a breathing membrane and an audio-reactive field.",
+     "u": "https://github.com/caitlynrandels-del/Paradox-Engine-via-Oroboro",
+     "pages": false,
+     "pu": "2026-08-05T22:57:22Z",
+     "l": "",
+     "live": null
+    },
+    {
+     "n": "oroboro-skeletal",
+     "d": "A small, tested chunk-grid of a placeholder skeleton, plus rhythm and tempo tools.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-skeletal",
+     "pages": false,
+     "pu": "2026-11-29T01:00:01Z",
+     "l": "",
+     "live": null
+    }
+   ]
+  },
+  {
+   "title": "Relay and mesh",
+   "blurb": "Independent parts, a shared notebook, consensus on the survivors.",
+   "items": [
+    {
+     "n": "oroboro-relay",
+     "d": "A resilient ATC companion sketch: each sector keeps its own state; deltas reconcile when the link returns.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-relay",
+     "pages": false,
+     "pu": "2026-11-27T23:02:51Z",
+     "l": "Swift",
+     "live": null
+    },
+    {
+     "n": "AegisMesh",
+     "d": "A self-healing logistics mesh that reroutes when a node is disrupted.",
+     "u": "https://github.com/caitlynrandels-del/AegisMesh",
+     "pages": false,
+     "pu": "2026-08-02T05:57:12Z",
+     "l": "JavaScript",
+     "live": null
+    },
+    {
+     "n": "sky-ari-ai",
+     "d": "World, logistics and OASIS sketches that sit beside the logistics mesh.",
+     "u": "https://github.com/caitlynrandels-del/sky-ari-ai",
+     "pages": false,
+     "pu": "2026-11-18T23:45:18Z",
+     "l": "HTML",
+     "live": null
+    }
+   ]
+  },
+  {
+   "title": "Simulations",
+   "blurb": "Relational testbeds. Numbers in these repos are model outputs, not measurements. Speculative only.",
+   "items": [
+    {
+     "n": "oroboro-metastasis-ecosystem",
+     "d": "A concurrent 3D ecosystem model of metastatic spread. Speculative modeling only; no clinical claims.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-metastasis-ecosystem",
+     "pages": false,
+     "pu": "2026-11-29T17:30:01Z",
+     "l": "Python",
+     "live": null
+    },
+    {
+     "n": "oroboro-metastasis-wall",
+     "d": "The wide \u201cwall\u201d run of that ecosystem: 15,000 paired tanks and 24 inputs. Speculative only.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-metastasis-wall",
+     "pages": false,
+     "pu": "2026-11-29T00:55:30Z",
+     "l": "Python",
+     "live": null
+    },
+    {
+     "n": "oroboro-multidb-sim-v4",
+     "d": "Calibrated multi-database cascade testbed (v4), with sponge and layer toggles. Speculative only.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-multidb-sim-v4",
+     "pages": false,
+     "pu": "2026-11-28T18:11:46Z",
+     "l": "Python",
+     "live": null
+    },
+    {
+     "n": "oroboro-multidb-sim-v3",
+     "d": "The previous iteration of the cascade testbed, kept so the two can be compared.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-multidb-sim-v3",
+     "pages": false,
+     "pu": "2026-11-28T18:13:17Z",
+     "l": "Python",
+     "live": null
+    },
+    {
+     "n": "metastatic-cascade-analysis",
+     "d": "Post-processing of a 1.21-million-run parameter sweep across organotropism settings. Speculative only.",
+     "u": "https://github.com/caitlynrandels-del/metastatic-cascade-analysis",
+     "pages": false,
+     "pu": "2026-11-29T00:58:19Z",
+     "l": "Python",
+     "live": null
+    },
+    {
+     "n": "oroboro-prevention-paper",
+     "d": "Prevention-lever tables taken from that cascade sweep. Speculative only.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-prevention-paper",
+     "pages": false,
+     "pu": "2026-11-29T00:59:46Z",
+     "l": "",
+     "live": null
+    },
+    {
+     "n": "epilepsy-sim",
+     "d": "A relational testbed mapped onto seizure dynamics, including a public-data gate note. Speculative only; no clinical claims.",
+     "u": "https://github.com/caitlynrandels-del/epilepsy-sim",
+     "pages": false,
+     "pu": "2026-11-27T23:02:39Z",
+     "l": "Python",
+     "live": null
+    },
+    {
+     "n": "oroboro-dejavu-hivemind-epilepsy",
+     "d": "A 3D \u201cfish-tank\u201d testbed for d\u00e9j\u00e0 vu, sync and epilepsy layers. Speculative only; no clinical claims.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-dejavu-hivemind-epilepsy",
+     "pages": false,
+     "pu": "2026-11-29T02:11:58Z",
+     "l": "HTML",
+     "live": null
+    },
+    {
+     "n": "oroboro-sports-launcher",
+     "d": "Multi-sport simulations and an unofficial NHL-style experience, with sealed backtests. Speculative only.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-sports-launcher",
+     "pages": false,
+     "pu": "2026-12-02T23:19:40Z",
+     "l": "HTML",
+     "live": null
+    },
+    {
+     "n": "oroboro-peterson-sandbox",
+     "d": "An armchair sandbox on public Peterson case material. Modeling only \u2014 no conclusions about guilt or innocence.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-peterson-sandbox",
+     "pages": false,
+     "pu": "2026-11-28T18:05:17Z",
+     "l": "HTML",
+     "live": null
+    },
+    {
+     "n": "oroboro-case-analysis",
+     "d": "Ecosystem modeling of two public case records (Ramsey and Peterson). Public data only; no conclusions about guilt or innocence.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-case-analysis",
+     "pages": false,
+     "pu": "2026-12-01T03:49:23Z",
+     "l": "Python",
+     "live": null
+    },
+    {
+     "n": "Orroboro-Wildfire-Sim-3D-Spatial-",
+     "d": "A real-time 3D wildfire visualization.",
+     "u": "https://github.com/caitlynrandels-del/Orroboro-Wildfire-Sim-3D-Spatial-",
+     "pages": false,
+     "pu": "2026-08-04T19:54:42Z",
+     "l": "HTML",
+     "live": null
+    },
+    {
+     "n": "OpenSourceDATASim",
+     "d": "An interactive simulation-platform prototype in a single HTML environment.",
+     "u": "https://github.com/caitlynrandels-del/OpenSourceDATASim",
+     "pages": false,
+     "pu": "2026-08-05T21:06:56Z",
+     "l": "",
+     "live": null
+    },
+    {
+     "n": "Simulation-Platform-ORO-",
+     "d": "A from-scratch agent-based SIR/SEIR simulator meant to make the dynamics visible.",
+     "u": "https://github.com/caitlynrandels-del/Simulation-Platform-ORO-",
+     "pages": false,
+     "pu": "2026-08-05T20:28:57Z",
+     "l": "",
+     "live": null
+    },
+    {
+     "n": "oroboro-launcher",
+     "d": "A command-line helper that turns HTML, Python or Swift folders into runnable apps.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-launcher",
+     "pages": false,
+     "pu": "2026-12-01T03:21:12Z",
+     "l": "Python",
+     "live": null
+    }
+   ]
+  },
+  {
+   "title": "Apps and twins",
+   "blurb": "Things you can open and look at \u2014 including the three live apps on this site.",
+   "items": [
+    {
+     "n": "VisionRxGuesstimate",
+     "d": "A visionOS sketch for rough prescription guesstimation on the device display. Not a medical device.",
+     "u": "https://github.com/caitlynrandels-del/VisionRxGuesstimate",
+     "pages": false,
+     "pu": "2026-11-17T22:18:51Z",
+     "l": "Swift",
+     "live": null
+    },
+    {
+     "n": "Wattson-Widget",
+     "d": "A small public widget in the archive.",
+     "u": "https://github.com/caitlynrandels-del/Wattson-Widget",
+     "pages": true,
+     "pu": "2026-08-26T16:52:50Z",
+     "l": "HTML",
+     "live": "https://caitlynrandels-del.github.io/Wattson-Widget/"
+    },
+    {
+     "n": "DnD_Widget_ChatGPT",
+     "d": "A small Dungeons & Dragons chat widget.",
+     "u": "https://github.com/caitlynrandels-del/DnD_Widget_ChatGPT",
+     "pages": false,
+     "pu": "2026-08-26T16:33:47Z",
+     "l": "HTML",
+     "live": null
+    },
+    {
+     "n": "dnd_ar_widget",
+     "d": "A Dungeons & Dragons campaign AR widget.",
+     "u": "https://github.com/caitlynrandels-del/dnd_ar_widget",
+     "pages": true,
+     "pu": "2026-08-25T02:47:54Z",
+     "l": "HTML",
+     "live": "https://caitlynrandels-del.github.io/dnd_ar_widget/"
+    },
+    {
+     "n": "O.W.L.S",
+     "d": "A small public widget in the archive.",
+     "u": "https://github.com/caitlynrandels-del/O.W.L.S",
+     "pages": true,
+     "pu": "2026-08-24T04:53:05Z",
+     "l": "HTML",
+     "live": "https://caitlynrandels-del.github.io/O.W.L.S/"
+    },
+    {
+     "n": "wii",
+     "d": "A small public experiment in the archive.",
+     "u": "https://github.com/caitlynrandels-del/wii",
+     "pages": true,
+     "pu": "2026-08-24T00:19:02Z",
+     "l": "HTML",
+     "live": "https://caitlynrandels-del.github.io/wii/"
+    },
+    {
+     "n": "Oroboro-Widgets-KISS-Style-...",
+     "d": "A handful of keep-it-simple Oroboro widgets.",
+     "u": "https://github.com/caitlynrandels-del/Oroboro-Widgets-KISS-Style-...",
+     "pages": false,
+     "pu": "2026-08-23T23:58:26Z",
+     "l": "HTML",
+     "live": null
+    },
+    {
+     "n": "colorado-water-rights-assistant",
+     "d": "A research assistant for Colorado decreed water rights and active calls, using official DWR/CDSS data.",
+     "u": "https://github.com/caitlynrandels-del/colorado-water-rights-assistant",
+     "pages": false,
+     "pu": "2026-11-17T22:47:31Z",
+     "l": "HTML",
+     "live": null
+    },
+    {
+     "n": "BROADWAY-PROJECTION-MASTER",
+     "d": "A living void stage \u2014 a canvas projection for large-screen backgrounds, with show-control hooks.",
+     "u": "https://github.com/caitlynrandels-del/BROADWAY-PROJECTION-MASTER",
+     "pages": false,
+     "pu": "2026-08-05T19:38:21Z",
+     "l": "",
+     "live": null
+    },
+    {
+     "n": "Full-Interactive-React-App-Firefly-Edition-",
+     "d": "A small cyberpunk game: a cyan orb that captures fireflies and stores them in mason jars.",
+     "u": "https://github.com/caitlynrandels-del/Full-Interactive-React-App-Firefly-Edition-",
+     "pages": false,
+     "pu": "2026-08-05T19:09:30Z",
+     "l": "",
+     "live": null
+    },
+    {
+     "n": "The-Live-Rig-Power-Play",
+     "d": "A packaged React front-end, built to feel tight and live, like a click-track on stage.",
+     "u": "https://github.com/caitlynrandels-del/The-Live-Rig-Power-Play",
+     "pages": false,
+     "pu": "2026-08-05T02:10:13Z",
+     "l": "HTML",
+     "live": null
+    },
+    {
+     "n": "Track-Generator",
+     "d": "A generator of Catmull-Rom spline tracks inside a spatial boundary.",
+     "u": "https://github.com/caitlynrandels-del/Track-Generator",
+     "pages": false,
+     "pu": "2026-08-05T21:59:17Z",
+     "l": "",
+     "live": null
+    },
+    {
+     "n": "Oroboro_Auto",
+     "d": "A single-file service-lane visualizer that looks up public vehicle data.",
+     "u": "https://github.com/caitlynrandels-del/Oroboro_Auto",
+     "pages": false,
+     "pu": "2026-08-06T02:36:14Z",
+     "l": "HTML",
+     "live": null
+    },
+    {
+     "n": "oroboro-world",
+     "d": "An earlier public copy of the Oroboro World experiment (this site\u2019s live world app is the one linked above).",
+     "u": "https://github.com/caitlynrandels-del/oroboro-world",
+     "pages": false,
+     "pu": "2026-12-02T22:45:35Z",
+     "l": "HTML",
+     "live": null
+    }
+   ]
+  },
+  {
+   "title": "Logs",
+   "blurb": "What was added, and when.",
+   "items": [
+    {
+     "n": "oroboro-repo-log",
+     "d": "A catalog and dated log of additions to the public GitHub work.",
+     "u": "https://github.com/caitlynrandels-del/oroboro-repo-log",
+     "pages": false,
+     "pu": "2026-11-30T23:08:17Z",
+     "l": "",
+     "live": null
+    }
+   ]
+  }
+ ],
+ "apps": [
+  {
+   "n": "Thinks like Caitlyn",
+   "d": "A chat that reasons in her Oroboro loop, grounds answers in the public notes, and speaks in two voices \u2014 technical and plain.",
+   "href": "oroboro-thinks-like-caitlyn.html",
+   "kind": "chat"
+  },
+  {
+   "n": "Relational Twin",
+   "d": "A full-screen talking partner with a learning ledger, live repo search, and a hidden architect panel behind a small orb.",
+   "href": "oroboro-relational-twin.html",
+   "kind": "chat"
+  },
+  {
+   "n": "Oroboro World",
+   "d": "Every public file, in one live 3D space you can orbit, zoom and watch the twins roam.",
+   "href": "oroboro-world.html",
+   "kind": "world"
+  }
+ ]
+}
