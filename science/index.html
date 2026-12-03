@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Oroboro · Science layer (speculative layering, sourced facts)</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Skeleton, frogs & amphibians, and the visible spectrum with optical-filter blinds — open-licensed text with attribution.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#07040f;--ink:#ece8ff;--dim:#9c93c4;--line:rgba(160,140,255,.22);--cy:#00d4ff;--mono:ui-monospace,SFMono-Regular,Menlo,monospace;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+--R:#ff4d5e;--O:#ff9a3d;--Y:#ffe14d;--G:#4dff88;--B:#4da6ff;--I:#6a5cff;--V:#c04dff}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans);padding:0 0 60px}
+a{color:var(--cy);text-decoration:none}
+#bar{position:sticky;top:0;z-index:20;background:rgba(7,4,15,.94);border-bottom:1px solid var(--line);padding:max(8px,env(safe-area-inset-top)) 14px 10px}
+.rb{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--R),var(--O),var(--Y),var(--G),var(--B),var(--I),var(--V));margin-bottom:8px}
+h1{font:600 17px var(--sans)}h1 .sp{font:600 10px var(--mono);letter-spacing:.12em;color:var(--Y);border:1px solid rgba(255,225,77,.4);border-radius:999px;padding:2px 7px;margin-left:6px;vertical-align:middle}
+#bar p{font-size:12.5px;color:var(--dim);margin-top:2px}
+.wrap{max-width:900px;margin:0 auto;padding:0 14px}
+#view{padding-top:12px}
+#q{width:100%;height:46px;border-radius:12px;border:1px solid var(--line);background:#0e0820;color:var(--ink);font:16px var(--sans);padding:0 14px;margin-top:8px;outline:none}
+#q:focus{border-color:var(--cy)}
+.row{display:flex;gap:6px;overflow-x:auto;padding:8px 0;scrollbar-width:none}.row::-webkit-scrollbar{display:none}
+.row button{flex:none;min-height:36px;padding:0 13px;border-radius:18px;border:1px solid var(--line);background:#0e0820;color:var(--dim);font:13px var(--sans)}
+.row button.on{color:#07040f;background:var(--cy);border-color:var(--cy)}
+h2.t{font:600 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cy);margin:22px 0 4px}
+.sub{margin:10px 0;border-left:4px solid var(--c);padding-left:10px}
+.sub>h3{font:600 15px var(--sans);display:flex;align-items:center;gap:8px;min-height:36px}
+.sub>h3 i{font:600 11px var(--mono);font-style:normal;color:var(--c);border:1px solid var(--c);border-radius:6px;padding:1px 6px}
+.sub>h3 small{color:var(--dim);font:12px var(--mono)}
+details.it{border-top:1px solid rgba(160,140,255,.12);padding:2px 0}
+details.it summary{cursor:pointer;list-style:none;min-height:40px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14.5px}
+details.it summary::-webkit-details-marker{display:none}
+details.it summary span.l{font:10.5px var(--mono);color:var(--dim);flex:none;border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+.body{padding:2px 0 12px;font-size:14px;color:#d6d0f0;white-space:pre-wrap;word-break:break-word}
+.meta{font:11.5px var(--mono);color:var(--dim);margin-top:8px;line-height:1.55;white-space:normal}
+.meta a{text-decoration:underline}
+.hit{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;background:rgba(14,8,32,.6)}
+.hit b{display:block;font-size:14.5px}.hit p{font-size:13.5px;color:#cfc8ee;margin-top:4px}.hit .src{font:11px var(--mono);color:var(--dim);margin-top:6px}
+.empty{color:var(--dim);padding:10px 2px}
+/* spectrum */
+#spec{margin:12px 0}
+.bands{display:flex;height:54px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.bands div{flex:var(--w);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#07040f;font:700 12px var(--mono);background:var(--c);transition:opacity .25s;text-align:center;line-height:1.15}
+.bands div small{font:500 9.5px var(--mono)}
+.bands div.off{opacity:.12}
+.bandnote{font-size:12px;color:var(--dim);margin-top:6px}
+/* blinds */
+.blinds{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:14px 0;background:rgba(14,8,32,.6)}
+.blinds h3{font:600 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--cy)}
+#bdesc{font-size:13.5px;color:#cfc8ee;margin:6px 0}
+#depthw{display:none;margin:6px 0}#depthw input{width:100%}
+.pool{position:relative;height:84px;border-radius:10px;margin-top:8px;overflow:hidden;background:linear-gradient(#bfe9ff,#1d8fd0 55%,#0a4c86)}
+.pool::after{content:"";position:absolute;left:8%;top:12%;width:46%;height:22%;border-radius:50%;background:rgba(255,255,255,var(--glare,.85));filter:blur(8px)}
+.pool span{position:absolute;right:8px;bottom:6px;font:10.5px var(--mono);color:#fff;opacity:.85}
+.xlink{border:1px dashed rgba(192,77,255,.5);border-radius:12px;padding:10px 12px;margin:16px 0;background:rgba(192,77,255,.06)}
+.xlink h3{font:600 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--V)}
+.xlink li{margin:6px 0 0 18px;font-size:13.5px;color:#d6d0f0}
+footer{margin:26px 0 0;color:var(--dim);font-size:12.5px;line-height:1.55}footer a{color:var(--dim);text-decoration:underline}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="blind" color-interpolation-filters="sRGB"><feColorMatrix id="bm" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"/></filter></defs></svg>
+<div id="bar">
+  <div class="rb"></div>
+  <h1>Science layer <span class="sp">SPECULATIVE LAYERING</span></h1>
+  <p>Facts below are sourced, openly-licensed text. Oroboro cross-links are analogies only. <a href="../">← Gateway</a></p>
+</div>
+<div class="wrap">
+  <div id="view">
+    <input id="q" type="search" placeholder="Search: urostyle, osteoclast, green rods, why water looks blue…" enterkeyhint="search" autocomplete="off">
+    <div class="row" id="chips"></div>
+    <div id="hits"></div>
+
+    <section id="spec">
+      <h2 class="t">ROYGBIV · the visible spectrum</h2>
+      <div class="bands" id="bands"></div>
+      <p class="bandnote" id="bandnote"></p>
+    </section>
+
+    <section class="blinds" aria-label="Optical filter blinds">
+      <h3>The blinds · optical filters</h3>
+      <div class="row" id="bl"></div>
+      <p id="bdesc"></p>
+      <div id="depthw"><label for="depth" style="font:12px var(--mono);color:var(--dim)">Pool depth: <b id="dv">3</b> m</label><input id="depth" type="range" min="0" max="30" step="1" value="3"></div>
+      <div class="pool" id="pool"><span id="pooltxt">pool surface · glare</span></div>
+    </section>
+
+    <section class="xlink">
+      <h3>Oroboro layering · speculative</h3>
+      <ul>
+        <li><b>Skeleton ↔ membranes / locking</b> — a rigid frame that decides what may move, like structure that sets which transitions are allowed.</li>
+        <li><b>Metamorphosis ↔ Δ Reconcile → Recombine</b> — one body plan dissolved and rebuilt, then checked for observable equivalence.</li>
+        <li><b>Blinds ↔ Oasis gate / Damper</b> — a filter passes, buffers or recycles by band, the way a gate commits, buffers or recycles.</li>
+        <li><b>ROYGBIV ↔ ordered stages</b> — seven named bands as a checklist for walking the loop in order.</li>
+      </ul>
+      <p class="meta">These are metaphors for thinking, not scientific claims.</p>
+    </section>
+
+    <div id="browse"></div>
+  </div>
+  <footer>
+    <p>Speculative modeling only; educational text, not medical advice. Sources: Wikipedia (CC BY-SA 4.0, revision links kept), Wikidata (CC0), Europe PMC open-access abstracts (CC BY / CC0), U.S. federal works (public domain), public-domain 1911 Britannica via Wikisource. Full per-item record: <a href="ATTRIBUTION.md">ATTRIBUTION.md</a> · <a href="attribution.json">attribution.json</a> · <a href="corpus.json">corpus.json</a>.</p>
+  </footer>
+</div>
+<script>
+(()=>{
+const $=s=>document.querySelector(s);
+const COL=['R','O','Y','G','B','I','V'];
+const TOPIC={skeleton:'Skeleton',amphibians:'Frogs & amphibians',light:'Light · ROYGBIV · blinds · pools'};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const STOP=new Set('a an the and or but if then so of to in on at for with from by as is are was were be been it its this that these those how what why when where who can could would should will about into than also like one some any all more most only over out use used via per'.split(' '));
+const tok=s=>((String(s||'').toLowerCase().match(/[a-z][a-z0-9\-]{2,24}/g))||[]).filter(w=>!STOP.has(w));
+let D=null,ST={topic:'all'},view='';
+
+/* ---- spectrum + blinds ---- */
+const BANDS=[{k:'R',n:'Red',lo:625,hi:750,rgb:[1,0,0]},{k:'O',n:'Orange',lo:590,hi:625,rgb:[1,.55,0]},{k:'Y',n:'Yellow',lo:565,hi:590,rgb:[1,1,0]},{k:'G',n:'Green',lo:500,hi:565,rgb:[0,1,.1]},{k:'B',n:'Blue',lo:450,hi:485,rgb:[0,.35,1]},{k:'I',n:'Indigo',lo:420,hi:450,rgb:[.25,0,1]},{k:'V',n:'Violet',lo:380,hi:420,rgb:[.55,0,1]}];
+const BL=[
+ {id:'none',n:'Clear',pass:'ROYGBIV',d:'No filter. All bands pass.'},
+ {id:'long',n:'Long-pass',pass:'RO',d:'Long-pass: passes longer wavelengths (about 590 nm and up) and absorbs shorter ones. Like a red or orange gel.'},
+ {id:'short',n:'Short-pass',pass:'GBIV',d:'Short-pass: passes shorter wavelengths (below about 565 nm) and absorbs longer ones.'},
+ {id:'bpR',n:'Band-pass red',pass:'R',d:'Band-pass: only a narrow band gets through, here red; everything else is absorbed or reflected.'},
+ {id:'bpG',n:'Band-pass green',pass:'G',d:'Band-pass green: a narrow window around green, the band water passes best.'},
+ {id:'bpB',n:'Band-pass blue',pass:'BIV',d:'Band-pass blue-violet: the short end of the spectrum only.'},
+ {id:'dich',n:'Dichroic magenta',pass:'ROBIV',d:'Dichroic filters reflect one band and transmit the rest by thin-film interference; this one removes green and passes red and blue-violet (magenta).'},
+ {id:'nd',n:'Neutral density',pass:'ROYGBIV',f:.35,d:'Neutral density: dims all bands about equally, so colors keep their balance but get darker.'},
+ {id:'pol',n:'Polarizer',pass:'ROYGBIV',f:.6,glare:.12,d:'Polarizer: passes light vibrating in one direction. Glare reflected off water is strongly polarized, so a polarizer cuts it. Watch the pool glare fade.'},
+ {id:'pool',n:'Pool water',pass:'POOL',d:'Pool water: water absorbs red first and blue last, so deeper water looks bluer-green. Slide the depth. Coefficients are illustrative approximations, not measurements.'}
+];
+let cur='none';
+function matrix(r,g,b){return `${r} 0 0 0 0  0 ${g} 0 0 0  0 0 ${b} 0 0  0 0 0 1 0`}
+function applyBlind(){
+  const f=BL.find(x=>x.id===cur)||BL[0]; let r=1,g=1,b=1,on=new Set(f.pass==='POOL'?[]:f.pass.split(''));
+  const dm=+$('#depth').value;
+  if(f.pass==='POOL'){
+    const k={r:.65,g:.07,b:.025}; r=Math.exp(-k.r*dm);g=Math.exp(-k.g*dm);b=Math.exp(-k.b*dm);
+    const m=Math.max(r,g,b,1e-3);r/=m;g/=m;b/=m; // keep readable; ratios carry the tint
+    const lev=Math.max(.45,Math.exp(-.02*dm)); r*=lev;g*=lev;b*=lev;
+    COL.forEach(c=>on.add(c));
+  }else if(f.id==='none'||f.f){const s=f.f||1;r=g=b=s}
+  else{
+    r=g=b=0; BANDS.forEach(bd=>{ if(on.has(bd.k)){r=Math.max(r,bd.rgb[0]);g=Math.max(g,bd.rgb[1]);b=Math.max(b,bd.rgb[2])}});
+    if(f.id==='dich'){g=0;r=1;b=1}
+    r=Math.max(r,.06);g=Math.max(g,.06);b=Math.max(b,.06);
+  }
+  $('#bm').setAttribute('values',matrix(r.toFixed(3),g.toFixed(3),b.toFixed(3)));
+  $('#view').style.filter=(f.id==='none')?'none':'url(#blind)';
+  document.querySelectorAll('#bands div').forEach(d=>d.classList.toggle('off',f.pass!=='POOL'&&!on.has(d.dataset.k)&&!(d.dataset.k==='V'&&on.has('V'))));
+  if(f.pass==='POOL'){document.querySelectorAll('#bands div').forEach(d=>{const a=({R:Math.exp(-.65*dm),O:Math.exp(-.45*dm),Y:Math.exp(-.2*dm),G:Math.exp(-.07*dm),B:Math.exp(-.025*dm),I:Math.exp(-.02*dm),V:Math.exp(-.02*dm)})[d.dataset.k];d.style.opacity=Math.max(.1,a).toFixed(2)})}
+  else document.querySelectorAll('#bands div').forEach(d=>d.style.opacity='');
+  $('#bdesc').textContent=f.d; $('#depthw').style.display=f.pass==='POOL'?'block':'none'; $('#dv').textContent=dm;
+  const pool=$('#pool'); pool.style.setProperty('--glare',f.glare!=null?f.glare:.85);
+  $('#pooltxt').textContent=f.id==='pol'?'polarizer on · glare reduced':'pool surface · glare';
+  document.querySelectorAll('#bl button').forEach(b=>b.classList.toggle('on',b.dataset.id===cur));
+}
+function initBlinds(){
+  $('#bl').innerHTML=BL.map(b=>`<button type="button" data-id="${b.id}">${b.n}</button>`).join('');
+  $('#bl').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b)return; cur=b.dataset.id; applyBlind()});
+  $('#depth').addEventListener('input',applyBlind);
+  $('#bands').innerHTML=BANDS.map(b=>`<div data-k="${b.k}" style="--c:var(--${b.k});--w:${b.hi-b.lo>20?b.hi-b.lo:20}">${b.k}<small>${b.lo}–${b.hi}</small></div>`).join('');
+  $('#bandnote').textContent='Wavelengths in nm, approximate (violet 380–450, blue 450–485, cyan 485–500, green 500–565, yellow 565–590, orange 590–625, red 625–750 per Wikipedia “Visible spectrum”). Indigo is Newton’s seventh name; shown near 420–450 by convention.';
+  applyBlind();
+}
+
+/* ---- corpus ---- */
+function topicNav(){
+  const ch=[['all','All']].concat(Object.keys(TOPIC).map(k=>[k,TOPIC[k]]));
+  $('#chips').innerHTML=ch.map(c=>`<button type="button" data-t="${c[0]}" class="${ST.topic===c[0]?'on':''}">${c[1]}</button>`).join('')+['urostyle','osteoclast','metamorphosis','green rods','chytrid','why water looks blue','polarized glare'].map(w=>`<button type="button" data-q="${w}">${w}</button>`).join('');
+}
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return; if(b.dataset.t){ST.topic=b.dataset.t;topicNav();browse();run($('#q').value)} else if(b.dataset.q){$('#q').value=b.dataset.q;run(b.dataset.q)}});
+function itemHTML(i,open){
+  const lic=esc(i.license).replace(/\(.*$/,'').trim();
+  const link=i.revision_url?` · <a href="${esc(i.revision_url)}" rel="noopener">revision</a>`:'';
+  const hist=i.history_url?` · <a href="${esc(i.history_url)}" rel="noopener">authors</a>`:'';
+  const extra=i.doi?` · DOI ${esc(i.doi)}`:'';
+  return `<details class="it" id="${esc(i.id)}"${open?' open':''}><summary><span>${esc(i.title)}</span><span class="l">${esc(lic)}</span></summary><div class="body">${esc(i.text)}</div><div class="meta">Source: ${esc(i.source)} · License: <a href="${esc(i.license_url)}" rel="noopener">${esc(i.license)}</a> · <a href="${esc(i.url)}" rel="noopener">original</a>${link}${hist}${extra} · retrieved ${esc(i.retrieved)}${i.modified?' · '+esc(i.modified):''}${i.authors?' · '+esc(String(i.authors).slice(0,140)):''}</div></details>`;
+}
+function browse(){
+  if(!D){$('#browse').innerHTML='';return}
+  let out='';
+  D.topics.filter(t=>ST.topic==='all'||ST.topic===t).forEach(t=>{
+    out+=`<h2 class="t">${TOPIC[t]}</h2>`;
+    D.order[t].forEach((s,si)=>{
+      const its=D.items.filter(i=>i.topic===t&&i.sub===s); if(!its.length)return;
+      const k=COL[(si+(t==='amphibians'?0:t==='light'?0:0))%7];
+      out+=`<div class="sub" style="--c:var(--${k})"><h3><i>${k}</i>${esc(s)} <small>${its.length}</small></h3><div class="lst" data-t="${t}" data-s="${esc(s)}">${its.slice(0,12).map(i=>itemHTML(i)).join('')}${its.length>12?`<button type="button" class="more" data-n="12" style="min-height:40px;margin:6px 0;background:none;border:1px solid var(--line);color:var(--cy);border-radius:10px;padding:0 12px">Show ${its.length-12} more</button>`:''}</div></div>`;
+    });
+  });
+  $('#browse').innerHTML=out;
+}
+$('#browse').addEventListener('click',e=>{const b=e.target.closest('.more'); if(!b)return; const l=b.parentNode,t=l.dataset.t,s=l.dataset.s; const its=D.items.filter(i=>i.topic===t&&i.sub===s); b.remove(); l.insertAdjacentHTML('beforeend',its.slice(12).map(i=>itemHTML(i)).join(''))});
+/* search */
+let IDX=null;
+function buildIdx(){
+  const post=new Map(),len=[];
+  D.items.forEach((it,n)=>{const w=tok(it.title+' '+it.title+' '+it.sub+' '+it.text); len[n]=w.length||1; const tf=new Map(); w.forEach(x=>tf.set(x,(tf.get(x)||0)+1)); tf.forEach((c,x)=>{let a=post.get(x); if(!a)post.set(x,a=[]); a.push([n,c])})});
+  IDX={post,len,N:D.items.length,avg:len.reduce((a,b)=>a+b,0)/Math.max(1,D.items.length)};
+}
+function search(q,n=14){
+  if(!IDX)return[]; const sc=new Map();
+  tok(q).forEach(w=>{const a=IDX.post.get(w); if(!a)return; const I=Math.log(1+(IDX.N-a.length+.5)/(a.length+.5)); a.forEach(([i,tf])=>{const bm=I*(tf*2.2)/(tf+1.2*(.25+.75*IDX.len[i]/IDX.avg)); sc.set(i,(sc.get(i)||0)+bm)})});
+  return [...sc.entries()].sort((a,b)=>b[1]-a[1]).map(x=>D.items[x[0]]).filter(i=>ST.topic==='all'||i.topic===ST.topic).slice(0,n);
+}
+function run(q){
+  q=(q||'').trim(); const box=$('#hits');
+  if(!q||!D){box.innerHTML='';return}
+  const r=search(q);
+  if(!r.length){box.innerHTML='<p class="empty">Nothing close in the sourced notes. Try a shorter word, or browse in order below.</p>';return}
+  const terms=tok(q);
+  box.innerHTML=r.map(i=>{const t=i.text.replace(/\s+/g,' '),low=t.toLowerCase();let at=0;for(const w of terms){const p=low.indexOf(w);if(p>=0){at=Math.max(0,p-70);break}}
+    const sn=(at?'…':'')+t.slice(at,at+230)+(t.length>at+230?'…':'');
+    return `<div class="hit"><b>${esc(i.title)}</b><p>${esc(sn)}</p><div class="src">${esc(TOPIC[i.topic])} · ${esc(i.sub)} · ${esc(i.license.replace(/\(.*$/,'').trim())} · <a href="#${esc(i.id)}" data-open="${esc(i.id)}">read here</a> · <a href="${esc(i.url)}" rel="noopener">original</a></div></div>`}).join('');
+}
+$('#hits').addEventListener('click',e=>{const a=e.target.closest('[data-open]'); if(!a)return; e.preventDefault(); openItem(a.dataset.open)});
+function openItem(id){
+  let el=document.getElementById(id);
+  if(!el){const it=D.items.find(i=>i.id===id); if(!it)return; const l=document.querySelector(`.lst[data-t="${it.topic}"][data-s="${CSS.escape(it.sub)}"]`)||document.querySelector('.lst'); if(l){const m=l.querySelector('.more'); if(m)m.click()} el=document.getElementById(id)}
+  if(el){el.open=true; el.scrollIntoView({behavior:'smooth',block:'center'})}
+}
+let tq=0; $('#q').addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(()=>run($('#q').value),120)});
+$('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();run($('#q').value)}});
+
+async function load(){
+  try{
+    const r=await fetch('corpus.json'); if(!r.ok) return;
+    D=await r.json(); buildIdx(); topicNav(); browse();
+    const h=decodeURIComponent((location.hash||'').slice(1)); const qs=new URLSearchParams(location.search).get('q');
+    if(qs){$('#q').value=qs;run(qs)} else if(h) setTimeout(()=>openItem(h),50);
+  }catch(e){ /* the spectrum and blinds still work offline */ }
+}
+topicNav(); initBlinds(); load();
+})();
+</script>
+</body>
+</html>
