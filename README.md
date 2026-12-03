@@ -20,3 +20,7 @@ Also in this repository:
 **Speculative modeling only.** These pages are not Caitlyn, not a person, and they make no clinical, legal or operational claims. Optional Gemini keys, if someone pastes one, stay in that person’s browser and are never part of this repository.
 
 Account: [caitlynrandels-del](https://github.com/caitlynrandels-del)
+
+## Science layer
+
+`science/` holds a public science layer built only from openly licensed or public-domain text: skeleton (human and vertebrate), frogs and amphibians across the sciences, and the ROYGBIV spectrum with optical-filter "blinds" and pool optics. Open `science/index.html` (also reachable from the gateway and its Ask box). Every item records source, license, URL and retrieval date in `science/ATTRIBUTION.md` and `science/attribution.json`; the text is in `science/corpus.json`. Wikipedia text is CC BY-SA 4.0 with revision links; Wikidata is CC0; Europe PMC items are CC BY/CC0 abstracts; U.S. federal works and 1911 Britannica (via Wikisource) are public domain. Oroboro cross-links on that page are speculative analogies; the facts are the sourced text.
