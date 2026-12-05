@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Oroboro · Science layer (speculative layering, sourced facts)</title>
+<title>Oroboro · Science layer (sourced facts)</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Skeleton, frogs & amphibians, and the visible spectrum with optical-filter blinds — open-licensed text with attribution.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -64,7 +64,7 @@ footer{margin:26px 0 0;color:var(--dim);font-size:12.5px;line-height:1.55}footer
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="blind" color-interpolation-filters="sRGB"><feColorMatrix id="bm" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"/></filter></defs></svg>
 <div id="bar">
   <div class="rb"></div>
-  <h1>Science layer <span class="sp">SPECULATIVE LAYERING</span></h1>
+  <h1>Science layer</h1>
   <p>Facts below are sourced, openly-licensed text. Oroboro cross-links are analogies only. <a href="../">← Gateway</a></p>
 </div>
 <div class="wrap">
@@ -109,7 +109,7 @@ footer{margin:26px 0 0;color:var(--dim);font-size:12.5px;line-height:1.55}footer
 const $=s=>document.querySelector(s);
 const COL=['R','O','Y','G','B','I','V'];
 const TOPIC={skeleton:'Skeleton',amphibians:'Frogs & amphibians',light:'Light · ROYGBIV · blinds · pools'};
-const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&','<':'<','>':'>','"':'"'}[c]));
 const STOP=new Set('a an the and or but if then so of to in on at for with from by as is are was were be been it its this that these those how what why when where who can could would should will about into than also like one some any all more most only over out use used via per'.split(' '));
 const tok=s=>((String(s||'').toLowerCase().match(/[a-z][a-z0-9\-]{2,24}/g))||[]).filter(w=>!STOP.has(w));
 let D=null,ST={topic:'all'},view='';
