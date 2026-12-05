@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>Oroboro Relational Twin v2 — Adaptive Twin (speculative demo)</title>
+<title>Oroboro Relational Twin v2 — Adaptive Twin</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <!-- BOOT HOOK (one line): enables web search + scans every public repo of the user on wake. Edit or delete. ?boot=off in the URL overrides it. -->
 <script>window.OROBORO_BOOT=Object.assign({webSearch:true,scanRepos:true,user:"caitlynrandels-del"},window.OROBORO_BOOT||{});</script>
@@ -147,7 +147,7 @@ canvas.spark{width:100%;height:46px;display:block;border:1px solid var(--line);b
 
 <div id="top">
   <span class="brand">Oroboro · Twin</span>
-  <span class="spec" title="Local rule/template engine plus optional Gemini. Not Caitlyn. Speculative modeling only.">SPECULATIVE DEMO</span>
+  
   
 </div>
 
@@ -156,7 +156,7 @@ canvas.spark{width:100%;height:46px;display:block;border:1px solid var(--line);b
   <!-- TALK -->
   <section class="win" id="w-talk" data-win="talk" aria-label="Talk">
     
-    <div class="specline">Speculative demo · rule-based sketch · not Caitlyn, not a person · no clinical claims</div>
+    <div class="specline">Rule-based sketch · not Caitlyn, not a person · no clinical claims</div>
     <div class="wb" id="talkBody">
       <div id="log" role="log" aria-live="polite"></div>
       <div id="quick"></div>
@@ -169,7 +169,7 @@ canvas.spark{width:100%;height:46px;display:block;border:1px solid var(--line);b
 
   <!-- ARCHITECT PANEL (hidden until the orb is tapped or /system is typed) -->
   <section class="win sheet" id="w-arch" data-win="arch" aria-label="Architect panel">
-    <div class="tb"><span class="tt">◌ Architect</span><span class="tag">speculative demo</span>
+    <div class="tb"><span class="tt">◌ Architect</span><span class="tag"></span>
       <button class="tbtn" data-act="close" aria-label="Close architect panel">✕</button></div>
     <div class="wb">
       <div class="grid" id="mini"></div>
@@ -184,7 +184,7 @@ canvas.spark{width:100%;height:46px;display:block;border:1px solid var(--line);b
         <h4>Answer (in my voice · speculative persona)</h4><pre class="out" id="qAnswer">Not delivered yet. Finish the chapters.</pre>
         <details><summary>Numbers (from the digest)</summary><div><pre class="out" id="qNums"></pre></div></details>
         <p class="muted" id="qSrc" style="margin-top:8px"></p></div></details>
-      <details data-sec="tele"><summary>Full telemetry &amp; demos</summary><div>
+      <details data-sec="tele"><summary>Full telemetry & demos</summary><div>
       <h4>Pipeline · Isolate → Reduce → Process → Reconcile → Recombine → Observable</h4>
       <div class="pipe" id="pipe"></div>
       <h4>Telemetry</h4>
@@ -199,7 +199,7 @@ canvas.spark{width:100%;height:46px;display:block;border:1px solid var(--line);b
         <div class="row"><input type="number" id="dA" value="2" style="width:76px"><input type="number" id="dB" value="6" style="width:76px"><input type="number" id="dC" value="14" style="width:76px">
         <button class="btn sm" id="dStep">Step</button><button class="btn sm" id="dAll">All</button></div>
         <pre class="out" id="dOut">Press Step.</pre></div></details>
-      <details id="demo2"><summary>2 · State reduction &amp; delta</summary><div>
+      <details id="demo2"><summary>2 · State reduction & delta</summary><div>
         <p class="muted">Whole = f(all parts). Parts are processed independently, then recombined. Drift one part and watch delta Δ appear.</p>
         <div class="row"><button class="btn sm" id="rRoll">Re-roll parts</button><span class="muted">drift</span><input type="range" id="rDrift" min="0" max="100" value="0" style="flex:1;min-width:120px;height:34px"></div>
         <pre class="out" id="rOut"></pre></div></details>
@@ -226,7 +226,7 @@ canvas.spark{width:100%;height:46px;display:block;border:1px solid var(--line);b
         <button class="btn sm" id="bCalm">Calm</button>
       </div>
       <div class="row" style="margin-top:8px"><button class="btn sm" id="bMeshOnly">Hide chat (mesh only)</button><label class="muted" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="meshOn" checked style="width:18px;height:18px">Background mesh</label></div></div></details>
-      <details data-sec="net"><summary>Search &amp; GitHub scan</summary><div><h4>Search (no backend · runs in this page)</h4>
+      <details data-sec="net"><summary>Search & GitHub scan</summary><div><h4>Search (no backend · runs in this page)</h4>
       <form class="row" id="sForm"><input type="search" id="sQ" placeholder="Search…" style="flex:1;min-width:150px;width:auto"><select id="sMode" style="width:auto"><option value="auto">auto</option><option value="own">my repos</option><option value="web">web</option><option value="all">all sources</option></select><button class="btn" type="submit">Search</button></form>
       <div id="sOut" style="margin-top:6px"></div>
       <h4>GitHub public repo scanner</h4>
@@ -235,11 +235,11 @@ canvas.spark{width:100%;height:46px;display:block;border:1px solid var(--line);b
       <input type="search" id="ghQ" placeholder="Filter repos…" style="margin-top:6px">
       <div id="ghList" style="margin-top:6px"></div>
     </div></details>
-      <details data-sec="conn"><summary>Connectivity &amp; sources</summary><div>
+      <details data-sec="conn"><summary>Connectivity & sources</summary><div>
       
       <div id="stList"></div>
       <div class="row" style="margin-top:8px"><button class="btn" id="diag">Run diagnostics</button><span class="muted" id="diagNote"></span></div>
-      <details><summary>CORS &amp; connectivity notes</summary><div class="muted" id="corsNotes"></div></details>
+      <details><summary>CORS & connectivity notes</summary><div class="muted" id="corsNotes"></div></details>
       </div></details>
       <details data-sec="cfg"><summary>Gemini · boot hook · reset</summary><div>
       <h4>Gemini (optional)</h4>
